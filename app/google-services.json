@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609670465386",
+    "project_id": "a206720-jiazhu-izwan-project2",
+    "storage_bucket": "a206720-jiazhu-izwan-project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609670465386:android:2814c8fa34538bfebd4713",
+        "android_client_info": {
+          "package_name": "com.example.a206720_jiazhu_izwan_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJTll8zZEsO8c0wDgHDCONwqooSc4CE88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
